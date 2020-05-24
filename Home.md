@@ -1,1 +1,1 @@
-Welcome to the training-load wiki!
+A few historical informative forum posts have been captured here.  Other forum posts can be viewed on the [Web Archive](http://web.archive.org/web/20140711031929/http://www.zonefivesoftware.com/sporttracks/forums/viewforum.php?f=47).
